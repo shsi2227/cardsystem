@@ -1,0 +1,20 @@
+{
+  "name": "商品管理系统",
+  "appid": "",
+  "description": "商品进销存与展示图生成",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "app-plus": { "usingComponents": true },
+  "mp-weixin": {
+    "appid": "填写你的小程序AppID",
+    "setting": { "urlCheck": false, "es6": true, "minified": true },
+    "usingComponents": true,
+    "permission": {
+      "scope.writePhotosAlbum": { "desc": "用于保存商品展示图到相册" }
+    },
+    "requiredPrivateInfos": []
+  },
+  "h5": { "title": "商品管理" },
+  "vueVersion": "3"
+}

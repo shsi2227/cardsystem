@@ -1,0 +1,21 @@
+{
+  "pages": [
+    { "path": "pages/index/index", "style": { "navigationBarTitleText": "商品管理" } },
+    { "path": "pages/detail/detail", "style": { "navigationBarTitleText": "商品详情" } },
+    { "path": "pages/poster/poster", "style": { "navigationBarTitleText": "生成展示图" } }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#1f2a44",
+    "backgroundColor": "#f4f6fa"
+  },
+  "tabBar": {
+    "color": "#8b93a5",
+    "selectedColor": "#3a6ff2",
+    "backgroundColor": "#ffffff",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "商品库" },
+      { "pagePath": "pages/poster/poster", "text": "展示图" }
+    ]
+  }
+}

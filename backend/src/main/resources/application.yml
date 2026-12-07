@@ -1,0 +1,37 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: goods-server
+  datasource:
+    # MySQL
+    url: jdbc:mysql://101.200.204.17:3306/goods?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: "Doge@99784#_"
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.MySQLDialect
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: false
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 12MB
+app:
+  upload-dir: ./uploads
+  upload-url-prefix: /uploads
+
+jwt:
+  # HS256 密钥，至少 32 字节；生产环境务必用环境变量覆盖
+  secret: ${JWT_SECRET:goods-server-jwt-secret-key-please-change-this-to-a-long-random-string-1234567890}
+  # token 有效期（毫秒），默认 24 小时
+  expiration: ${JWT_EXPIRATION:86400000}
+
+logging:
+  level:
+    org.hibernate.SQL: warn
